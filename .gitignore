@@ -1,0 +1,16 @@
+# Virtual environment
+venv/
+env/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Log files
+*.log
+request_log.txt
+
+# IDE
+.vscode/
+.idea/
